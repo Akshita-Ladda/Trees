@@ -1,0 +1,98 @@
+body, html {
+    height: 100%;
+    background-color: black;
+    padding: 0px;
+    margin: 0;
+}
+
+#parralax1 {
+    /* The image used */
+    background-image: url("Tree 1.jpg");
+  
+    /* Full height */
+    height: 100%;
+  
+    /* Create the parallax scrolling effect */
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+#parralax2 {
+    /* The image used */
+    background-image: url("Tree 2.png");
+  
+    /* Full height */
+    height: 100%;
+  
+    /* Create the parallax scrolling effect */
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#parralax3 {
+    /* The image used */
+    background-image: url("Tree 3.webp");
+  
+    /* Full height */
+    height: 100%;
+  
+    /* Create the parallax scrolling effect */
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+span{
+    color: white;
+    text-align: center;
+    margin: 50%;
+    margin-top: 50%;
+    
+}
+
+h1, h2{
+    text-align: center;
+    font-family: "Verdana";
+}
+
+h1 {
+    color: white;
+}
+
+#Blue {
+    color: #a5f2f3;
+}
+
+#Red {
+    color: #7d5839;
+}
+
+p{
+    color: #c3c3c3;
+    padding: 1% 4% 0.5% 4% ;
+    font-family: Calibri;
+    font-size: large;
+}
+
+#Redwood {
+    background-color: black;
+    margin: 0px;
+    padding: 1px;
+    
+}
+
+#Frozen {
+    background-color: black;
+    margin: 0px;
+    padding: 1px;
+}
+
+div {
+    margin: 0px;
+    padding: 0px;
+}
